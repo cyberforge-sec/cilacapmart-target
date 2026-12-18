@@ -93,19 +93,19 @@ Sesudah DB diperbesar, batas berikutnya muncul pada spike 250 pengguna dengan `P
 
 Dashboard stress 100 dengan konfigurasi default. POST pesanan mencatat 984 sampel, error 20,63%, dan p95 661 ms.
 
-![Dashboard JMeter stress 100](bukti-ss/stress-100.png)
+![Dashboard JMeter stress 100](https://github.com/cyberforge-sec/cilacapmart-target/releases/download/bukti-pengujian/stress-100.png)
 
 Pantauan `/metrics` tiap 3 detik. PekerjaAktif menyentuh 8/8 dan dbAktif menyentuh batas pool pada keempat pengujian yang dipantau.
 
-![Tabel puncak pekerjaAktif dan dbAktif](bukti-ss/monitor-metrics.png)
+![Tabel puncak pekerjaAktif dan dbAktif](https://github.com/cyberforge-sec/cilacapmart-target/releases/download/bukti-pengujian/monitor-metrics.png)
 
 Dashboard stress 100 dengan `POOL_DB=6`. Error total menjadi 0% dalam pengujian ini.
 
-![Dashboard JMeter stress 100 POOL_DB 6](bukti-ss/stress-100-db6.png)
+![Dashboard JMeter stress 100 POOL_DB 6](https://github.com/cyberforge-sec/cilacapmart-target/releases/download/bukti-pengujian/stress-100-db6.png)
 
 Dashboard spike 250 pengguna dengan `POOL_DB=6`. Error tercatat pada ketiga sampler.
 
-![Dashboard JMeter spike 250 POOL_DB 6](bukti-ss/spike-250-db6.png)
+![Dashboard JMeter spike 250 POOL_DB 6](https://github.com/cyberforge-sec/cilacapmart-target/releases/download/bukti-pengujian/spike-250-db6.png)
 
 ## Struktur repo
 
@@ -114,7 +114,6 @@ src/main/kotlin/com/praktikum/testing/Main.kt  server target lokal
 praktikum-perf/rencana.jmx                     rencana uji JMeter
 praktikum-perf/perf.js                         skrip pengujian k6
 praktikum-perf/ids.csv                         id produk untuk sampler detail dan pesanan
-bukti-ss/                                      screenshot dashboard dan pantauan /metrics
 build.gradle.kts                               plugin Kotlin JVM dan konfigurasi aplikasi
 settings.gradle.kts                            nama project dan foojay resolver
 ```
