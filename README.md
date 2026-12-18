@@ -109,11 +109,11 @@ Dashboard spike 250 pengguna dengan `POOL_DB=6`. Error tercatat pada ketiga samp
 
 ## Struktur repo
 
-```text
-src/main/kotlin/com/praktikum/testing/Main.kt  server target lokal
-praktikum-perf/rencana.jmx                     rencana uji JMeter
-praktikum-perf/perf.js                         skrip pengujian k6
-praktikum-perf/ids.csv                         id produk untuk sampler detail dan pesanan
-build.gradle.kts                               plugin Kotlin JVM dan konfigurasi aplikasi
-settings.gradle.kts                            nama project dan foojay resolver
-```
+| File | Isi |
+|---|---|
+| `src/main/kotlin/com/praktikum/testing/Main.kt` | Server target lokal |
+| `praktikum-perf/rencana.jmx` | Rencana uji JMeter |
+| `praktikum-perf/perf.js` | Skrip pengujian k6 |
+| `praktikum-perf/ids.csv` | Id produk untuk sampler detail dan pesanan |
+| `build.gradle.kts` | Plugin Kotlin JVM dan konfigurasi aplikasi |
+| `settings.gradle.kts` | Nama project dan foojay resolver |
