@@ -1,4 +1,4 @@
-# Praktikum Modul 7: Performance dan Load Testing CilacapMart
+# Performance dan Load Testing CilacapMart
 
 Repo ini berisi layanan target lokal untuk praktikum pengujian kinerja. Server HTTP di `src/main/kotlin/com/praktikum/testing/Main.kt` memakai server bawaan JDK, tanpa library tambahan. Server hanya terikat ke `127.0.0.1:8080`. Rencana uji JMeter dan skrip k6 ada di folder `praktikum-perf/`.
 
